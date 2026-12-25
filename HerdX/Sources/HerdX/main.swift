@@ -188,7 +188,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, NSSp
         sidebar.onToggleMute = { [weak self] in self?.toggleSounds() }
         sidebar.show(muted: !preferences.agentSounds)
 
-        window = NSWindow(
+        window = TitleBarWindow(
             contentRect: NSRect(
                 x: 0, y: 0,
                 width: CGFloat(cols) * cell.width + SidebarView.width,
